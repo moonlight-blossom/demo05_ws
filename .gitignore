@@ -1,0 +1,60 @@
+# ROS 工作空间核心忽略目录
+build/
+devel/
+install/
+log/
+install_isolated/
+build_isolated/
+
+# catkin/colcon 生成的文件
+.catkin_workspace
+CMakeLists.txt.user
+CMakeLists.txt
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+CMakeFiles/
+
+# 编译/链接生成的中间文件
+*.o
+*.so
+*.so.*
+*.a
+*.out
+*.bin
+*.exe
+*.elf
+*.map
+*.log
+*.txt~
+
+# 编辑器/IDE 临时文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ROS 日志与运行时文件
+rosout.log
+roslaunch.log
+*.bag
+*.bag.active
+*.bag.orig
+*.bag.temp
+
+# Python 缓存文件
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 其他临时文件
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
